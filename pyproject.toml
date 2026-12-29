@@ -1,0 +1,23 @@
+[project]
+name = "rpgm-suite"
+version = "2.9.0"
+description = "RPG Maker MV/MZ All-in-One Suite"
+requires-python = ">=3.10"
+dependencies = [
+    "flet",
+    "requests",
+    "openai",
+]
+
+[tool.flet]
+org = "com.ujang.rpgmsuite"
+product = "RPGM Suite"
+company = "Ujang"
+
+[tool.flet.android]
+permissions = [
+    "android.permission.INTERNET",
+    "android.permission.READ_EXTERNAL_STORAGE",
+    "android.permission.WRITE_EXTERNAL_STORAGE",
+    "android.permission.MANAGE_EXTERNAL_STORAGE",
+]
